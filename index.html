@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3f5f8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="description" content="职业雷达：以岗位为中心的出海职业情报——行业信号、招聘趋势、AI 技能影响、转岗路径与每周行动。">
+  <title>职业雷达 · DTC 站点运营</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ccfbf1' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='9' fill='none' stroke='%2399f6e4' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%23ffffff'/%3E%3Cpath d='M32 32 L48 20' stroke='%23ffffff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="view" id="view" tabindex="-1"></main>
+    <nav class="tabbar" id="tabbar" aria-label="主导航"></nav>
+    <div class="sheet-root" id="sheet" hidden></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="data/registry.js"></script>
+  <script src="data/occupations/dtc-site-operator.js"></script>
+  <script src="data/occupations/amazon-platform-operator.js"></script>
+  <script src="data/signals.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
