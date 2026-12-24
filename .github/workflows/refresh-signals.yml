@@ -1,6 +1,11 @@
 name: 职业雷达 · 信号刷新
 
 on:
+  push:
+    paths:
+      - "scripts/**"
+      - ".github/workflows/refresh-signals.yml"
+      - ".github/hiring-review-checklist.md"
   schedule:
     - cron: "30 0 * * *" # 每天 08:30（北京时间）抓取 RSS 与公告候选
     - cron: "0 1 1 * *"  # 每月 1 日 09:00（北京时间）提醒复核招聘数据
@@ -24,7 +29,7 @@ concurrency:
 
 jobs:
   collect:
-    if: (github.event_name == 'schedule' && github.event.schedule == '30 0 * * *') || (github.event_name == 'workflow_dispatch' && inputs.job != 'monthly')
+    if: github.event_name == 'push' || (github.event_name == 'schedule' && github.event.schedule == '30 0 * * *') || (github.event_name == 'workflow_dispatch' && inputs.job != 'monthly')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
