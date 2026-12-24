@@ -34,6 +34,7 @@ scripts/sources.mjs        采集源查询词、关注公司、主题规则、�
 scripts/collect-signals.mjs 抓取 RSS + 巨潮资讯公告 → 去重分类 → 写入 candidates.js
 scripts/state/candidates.json 采集状态（已见 id 与待审条目，自动提交）
 .github/workflows/refresh-signals.yml 每日抓取候选 + 每月招聘复核提醒
+.github/hiring-review-checklist.md 每月复核 issue 的正文模板
 scripts/start-local.ps1    局域网静态服务器（PowerShell TcpListener）
 start-local.bat            一键启动本地预览
 ```
