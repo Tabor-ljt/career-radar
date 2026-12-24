@@ -8,7 +8,7 @@
 
 | 入口 | 内容 |
 |---|---|
-| 变化 | 行业事件卡片（事实 + 信源分层 + 可信度 + 对你的岗位的影响 + 建议动作）、筛选（全部 / 与我相关 / 已证实 / 第三方估算 / 弱信号）、同类目关注列表 |
+| 变化 | 行业事件卡片（事实 + 信源分层 + 可信度 + 对你的岗位的影响 + 建议动作）、筛选（全部 / 与我相关 / 已证实 / 第三方估算 / 弱信号）、同类目关注列表、待审候选信号（自动抓取的原始条目，人工审核后才升级为正式事件） |
 | 岗位 | 核心任务画像（AI 暴露类型：替代 / 压缩 / 增强 / 新增、可自动化度）、指标与工具、招聘趋势与四因子前景、JD 变化、AI Skill 逐条四段式解析（输入 → 工作流 → 产出 → 人的角色） |
 | 路径 | 转岗 / 晋升路径（技能相邻度匹配、可迁移技能、缺口、3–6 个月计划、可验证产出物） |
 | 行动 | 每周 / 每月行动清单（勾选持久化）、自定义行动、自动沉淀的简历 / 作品集素材 |
@@ -28,10 +28,29 @@ assets/styles.css          移动端优先样式
 assets/app.js              渲染与交互（localStorage 持久化档案 / 勾选 / 自定义行动）
 data/registry.js           岗位注册表、信号容器
 data/occupations/*.js      岗位数据包（每个岗位一个文件）
-data/signals.js            行业事件与关注列表（跨岗位共享，按 occupations 字段过滤）
+data/signals.js            行业事件与关注列表（跨岗位共享，按 occupations 字段过滤；人工审核后的正式数据）
+data/candidates.js         待审候选信号（由 scripts/collect-signals.mjs 自动生成，勿手改）
+scripts/sources.mjs        采集源查询词、关注公司、主题规则、噪音过滤词（增删改只动这里）
+scripts/collect-signals.mjs 抓取 RSS + 巨潮资讯公告 → 去重分类 → 写入 candidates.js
+scripts/state/candidates.json 采集状态（已见 id 与待审条目，自动提交）
+.github/workflows/refresh-signals.yml 每日抓取候选 + 每月招聘复核提醒
 scripts/start-local.ps1    局域网静态服务器（PowerShell TcpListener）
 start-local.bat            一键启动本地预览
 ```
+
+## 内容如何刷新（自动抓取 + 人工审核）
+
+| 内容 | 更新方式 | 频率 |
+|---|---|---|
+| 行业事件 `data/signals.js` | 人工审核后写入（补 summary、verification、impacts） | 随审核 |
+| 待审候选 `data/candidates.js` | GitHub Actions 自动抓取并 commit，只进入「变化」页底部「待审候选」区 | 每天 08:30（北京时间） |
+| 招聘趋势 `trend.*` | 各招聘平台有登录墙与反爬，不自动抓取；每月 1 日 Workflow 自动开 issue 提醒人工复核 | 每月 |
+| 个人档案 / 自评 / 行动勾选 | 浏览器 localStorage | 实时 |
+
+- 抓取源：Google News（跨境电商 / 独立站 DTC / 关注公司 / 电商 AI / 全球 DTC）、Bing News、巨潮资讯 A 股关注公司官方公告。查询词、公司名单、主题规则、噪音过滤词都在 `scripts/sources.mjs`。
+- 自动抓取结果带「待审 / 未审核」标记，**不会**进入正式信号和「与我相关」统计；在「变化」页底部展开待审区，点开原文核对后，把值得保留的条目交给 AI 助手写入 `data/signals.js`（或自行编辑），写入后采集脚本会按标题相似度去重。
+- 也可在仓库 Actions 页手动触发：`职业雷达 · 信号刷新` → Run workflow → 选 `daily` 或 `monthly`。
+- GitHub 会在仓库 60 天无提交后暂停定时工作流；每日自动提交会持续刷新活跃状态，无需额外操作。
 
 ## 新增一个岗位数据包
 

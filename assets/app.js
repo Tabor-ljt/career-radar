@@ -4,10 +4,12 @@
   var REG = window.RadarRegistry;
   var STORE = window.RadarStore;
   var SIGNALS = window.RadarSignals;
+  var CAND = window.RadarCandidates || { items: [] };
 
   var LS_PROFILE = "radar.profile.v1";
   var LS_DONE = "radar.actions.v1";
   var LS_CUSTOM = "radar.custom.v1";
+  var LS_DISMISS = "radar.cand.dismissed.v1";
 
   var ICONS = {
     radar: '<path d="M3 12h3.5l2.5-7 4 14 2.5-7H21"/>',
@@ -69,7 +71,8 @@
   if (!profile.self) profile.self = {};
   var doneMap = load(LS_DONE, {});
   var customActions = load(LS_CUSTOM, []);
-  var state = { tab: "feed", feedFilter: "all", sheet: false };
+  var dismissed = load(LS_DISMISS, []);
+  var state = { tab: "feed", feedFilter: "all", sheet: false, candOpen: false };
   var toastTimer = null;
 
   function saveProfile() { save(LS_PROFILE, profile); }
@@ -87,6 +90,11 @@
     var hitCompany = (e.companies || []).some(function (c) { return profile.watch.indexOf(c) > -1; });
     var hitTheme = (e.themes || []).some(function (t) { return profile.themes.indexOf(t) > -1; });
     return hitCompany || hitTheme;
+  }
+  function pendingCandidates(occId) {
+    return (CAND.items || []).filter(function (c) {
+      return (!c.occupations || c.occupations.indexOf(occId) > -1) && dismissed.indexOf(c.id) === -1;
+    });
   }
   function allThemes() {
     var seen = {};
@@ -184,6 +192,28 @@
     '</article>';
   }
 
+  function candidateCard(c) {
+    var tags = (c.companies || []).map(function (x) {
+      return '<span class="chip" style="height:20px;padding:0 7px;font-size:10.5px">' + esc(x) + '</span>';
+    }).concat((c.themes || []).map(function (x) {
+      return '<span class="chip accent" style="height:20px;padding:0 7px;font-size:10.5px">' + esc(x) + '</span>';
+    }));
+    return '<div class="cand-item" data-cand="' + esc(c.id) + '">' +
+      '<div class="cand-head">' +
+        '<span class="badge ' + (c.priority === "high" ? "neg" : "weak") + '">' + (c.priority === "high" ? "高优先级 · 待审" : "待审") + '</span>' +
+        '<span class="badge type">' + esc(c.type || "媒体转引") + '</span>' +
+        '<span class="tiny muted" style="margin-left:auto">' + esc(c.date) + '</span>' +
+      '</div>' +
+      '<a class="cand-title" href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.title) + '</a>' +
+      (c.summary ? '<p class="cand-sum">' + esc(c.summary) + '</p>' : '') +
+      (tags.length ? '<div class="chips" style="margin-top:6px">' + tags.join("") + '</div>' : '') +
+      '<div class="cand-foot">' +
+        '<span>来源：' + esc(c.source.name) + '</span>' +
+        '<button class="link-btn" data-act="dismiss-cand" data-id="' + esc(c.id) + '">忽略</button>' +
+      '</div>' +
+    '</div>';
+  }
+
   function renderFeed() {
     var occ = currentOcc();
     var all = currentEvents().slice().sort(function (a, b) {
@@ -200,6 +230,9 @@
     var high = relatedAll.filter(function (e) { return e.priority === "high"; });
     var watchedCount = profile.watch.length;
     var hasProfile = profile.themes.length || profile.watch.length;
+    var candAll = pendingCandidates(occ.id);
+    var candList = state.feedFilter === "related" ? candAll.filter(isRelated) : candAll;
+    var showCand = candList.length && state.feedFilter !== "ok" && state.feedFilter !== "est";
 
     var filters = [
       { id: "all", label: "全部 " + all.length },
@@ -226,6 +259,15 @@
         '<div class="alert">' +
           '<span class="alert-ico">' + icon("alert", 15) + '</span>' +
           '<div><b>重点关注 · ' + high.length + ' 条高优先级变化</b><p>' + esc(high[0].title) + '</p></div>' +
+        '</div>' +
+      '</section>';
+    }
+
+    if (showCand) {
+      html += '<section class="section">' +
+        '<div class="cand-notice">' +
+          '<div><b>自动抓取到 ' + candList.length + ' 条待审候选</b><p>来自 RSS 与巨潮公告，未经人工审核，不计入上方信号；点开原文核对后，重要条目再写成正式事件。</p></div>' +
+          '<button class="btn accent" data-act="goto-cand">查看待审</button>' +
         '</div>' +
       '</section>';
     }
@@ -262,6 +304,23 @@
       '</div>' +
       '<p class="section-note">关注列表是“被动监测”的起点：涉及这些公司的信号会优先出现在「与我相关」中。数据随公开报道更新，估算数据已单独标注。</p>' +
     '</section>';
+
+    if (showCand) {
+      html += '<section class="section" id="candidates">' +
+        '<div class="section-head">' +
+          '<div><div class="section-kicker">REVIEW QUEUE</div><div class="section-title">待审候选信号</div></div>' +
+          '<span class="small muted">' + candList.length + ' 条 · 自动抓取</span>' +
+        '</div>' +
+        '<details class="fold" id="cand-details"' + (state.candOpen ? ' open' : '') + '>' +
+          '<summary><span class="badge weak">未审核</span><span class="task-name">RSS 与官方公告 · 未人工验证</span><span class="muted">' + icon("chev", 16) + '</span></summary>' +
+          '<div class="fold-body">' +
+            candList.map(candidateCard).join("") +
+            '<p class="section-note">审核流程：点开原文核对 → 值得保留的交给 AI 助手写入 data/signals.js（补写 summary / verification / impacts）→ 写入后采集脚本会按标题去重，不再出现在这里。「忽略」只保存在本机浏览器。</p>' +
+            (CAND.checkedAt ? '<p class="section-note">最近自动抓取：' + esc(CAND.checkedAt.slice(0, 10)) + '</p>' : '') +
+          '</div>' +
+        '</details>' +
+      '</section>';
+    }
 
     $('#view').innerHTML = html;
   }
@@ -589,6 +648,7 @@
           '<li><b>招聘趋势口径</b>：公开报道与第三方监测的二次转引，非官方统计；不同平台口径（职位量 vs 招聘占比）不可直接相加，仅用于判断方向。</li>' +
           '<li><b>AI 暴露度</b>：任务级估算 = 影响类型权重 × 可自动化程度（1–5），按你自评的任务组合加权，不预测精确替代比例。</li>' +
           '<li><b>多岗位切换</b>：每个岗位是一个独立数据包（data/occupations/*.js），切换后「变化 / 岗位 / 路径 / 行动 / 档案」全部按该数据包重新渲染。当前已注册 ' + REG.occupations.length + ' 个岗位数据包。</li>' +
+          '<li><b>自动刷新</b>：每天 08:30（北京时间）由 GitHub Actions 抓取 Google News / Bing News RSS 与巨潮资讯公告，只生成「待审候选」（data/candidates.js），不直接上线；人工核对后再写入 data/signals.js。招聘数据每月 1 日自动创建复核 issue。' + (CAND.checkedAt ? '最近自动抓取：' + esc(CAND.checkedAt.slice(0, 10)) + '。' : '') + '</li>' +
           '<li><b>隐私</b>：档案、自评与行动勾选只保存在本机浏览器 localStorage，不上传。</li>' +
         '</ul>' +
         '<div class="disclaimer">免责声明：本工具为个人职业参考，不构成薪酬、录用或投资建议；第三方估算与社媒信息已标注来源与可信度，请以原始信源为准。版本 v' + esc(REG.version) + ' · 更新于 ' + esc(REG.updatedAt) + '。</div>' +
@@ -701,6 +761,17 @@
       saveDone();
       rerender(true);
       if (doneMap[aid]) showToast("已完成，素材已加入作品集");
+    } else if (act === "goto-cand") {
+      state.candOpen = true;
+      render();
+      var candSec = document.getElementById("candidates");
+      if (candSec) candSec.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (act === "dismiss-cand") {
+      var cid = el.getAttribute("data-id");
+      if (dismissed.indexOf(cid) === -1) dismissed.push(cid);
+      save(LS_DISMISS, dismissed);
+      rerender(true);
+      showToast("已忽略该候选（仅本机）");
     } else if (act === "goto-ai") {
       state.tab = "role";
       render();
@@ -712,10 +783,12 @@
           localStorage.removeItem(LS_PROFILE);
           localStorage.removeItem(LS_DONE);
           localStorage.removeItem(LS_CUSTOM);
+          localStorage.removeItem(LS_DISMISS);
         } catch (e) { /* ignore */ }
         profile = { occupationId: REG.defaultId, themes: [], watch: [], self: {} };
         doneMap = {};
         customActions = [];
+        dismissed = [];
         state.tab = "feed";
         state.feedFilter = "all";
         render();
@@ -777,6 +850,10 @@
     rerender(true);
     showToast("已添加");
   });
+
+  document.addEventListener("toggle", function (ev) {
+    if (ev.target && ev.target.id === "cand-details") state.candOpen = ev.target.open;
+  }, true);
 
   window.addEventListener("keydown", function (ev) {
     if (ev.key === "Escape" && state.sheet) { state.sheet = false; renderSheet(); }

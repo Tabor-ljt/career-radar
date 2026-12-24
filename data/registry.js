@@ -1,6 +1,6 @@
 window.RadarRegistry = {
-  version: "0.1.0",
-  updatedAt: "2026-12-23",
+  version: "0.2.0",
+  updatedAt: "2026-12-24",
   defaultId: "dtc-site-operator",
   occupations: ["dtc-site-operator", "amazon-platform-operator"]
 };

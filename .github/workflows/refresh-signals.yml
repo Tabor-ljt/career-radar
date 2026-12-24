@@ -1,0 +1,82 @@
+name: 职业雷达 · 信号刷新
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 每天 08:30（北京时间）抓取 RSS 与公告候选
+    - cron: "0 1 1 * *"  # 每月 1 日 09:00（北京时间）提醒复核招聘数据
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "运行项：daily = 抓取候选信号，monthly = 提醒复核招聘数据"
+        type: choice
+        default: daily
+        options:
+          - daily
+          - monthly
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: refresh-signals
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: (github.event_name == 'schedule' && github.event.schedule == '30 0 * * *') || (github.event_name == 'workflow_dispatch' && inputs.job != 'monthly')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 抓取候选信号（待人工审核）
+        run: node scripts/collect-signals.mjs
+
+      - name: 有变化则提交
+        run: |
+          if git diff --quiet -- data/candidates.js scripts/state/candidates.json; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git add data/candidates.js scripts/state/candidates.json
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "chore(signals): 自动抓取候选信号 $(TZ=Asia/Shanghai date +%F)"
+          git push
+
+  monthly-reminder:
+    if: (github.event_name == 'schedule' && github.event.schedule == '0 1 1 * *') || (github.event_name == 'workflow_dispatch' && inputs.job == 'monthly')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 创建招聘数据月度复核 issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          month=$(TZ=Asia/Shanghai date +%Y-%m)
+          title="招聘数据月度复核 · $month"
+          if gh issue list --repo "$REPO" --state open --search "$title in:title" --json title --jq '.[].title' | grep -qF "$title"; then
+            echo "本月提醒已存在：$title"
+            exit 0
+          fi
+          gh issue create --repo "$REPO" --title "$title" --body "$(cat <<'EOF'
+每月 1 日由 GitHub Actions 自动创建。招聘平台有登录墙与反爬，招聘数据不自动抓取，按这张清单每月人工复核一次：
+
+- [ ] 打开 data/occupations/dtc-site-operator.js，复核 trend.signals（数值、周期、来源链接），有新一期公开数据则更新
+- [ ] 打开 data/occupations/amazon-platform-operator.js，同样复核 trend.signals
+- [ ] 复核 trend.jdChanges 的「要求在升高 / 在弱化」是否有新证据
+- [ ] 有新数据时更新对应文件的 trend.summary，并更新 data/registry.js 的 updatedAt
+- [ ] 提交后确认 GitHub Pages 重建完成，站点顶部日期已更新
+
+口径提醒：不同平台（职位量 vs 招聘占比）不可直接相加，只用于判断方向；优先职友集、前程无忧、猎聘、Boss 直聘公开发布的数据报道。
+EOF
+)"
+          echo "已创建 issue：$title"
