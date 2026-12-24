@@ -1,7 +1,7 @@
 /* 由 scripts/collect-signals.mjs 自动生成，请勿手改；审核后把事件写入 data/signals.js */
 (function () {
   var C = window.RadarCandidates = window.RadarCandidates || { items: [] };
-  C.checkedAt = "2026-12-24T09:03:15.385Z";
+  C.checkedAt = "2026-12-24T09:23:04.815Z";
   C.windowDays = 14;
   C.items = [
   {
@@ -446,6 +446,31 @@
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85c1doS01FXzM4aXEwMkY0cGoxM1ZsWkc0d0dRSGdNdXluN1hjVkZDM0tMYkdJelM3eHJPaFpTWUZUbjM4OHNIT2QyQVZjQzkwOVlnWmlpbVNiaXNteUpLcA?oc=5",
     "companies": [
       "华凯易佰"
+    ],
+    "themes": [
+      "竞品动态"
+    ],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
+    ]
+  },
+  {
+    "id": "cand-24a281bc0d",
+    "date": "2026-12-18",
+    "firstSeen": "2026-12-24",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "攻陷海外年轻人 SHEIN“按需生产”改写时尚规则｜企业出海 | 经济发展 | 焦点纵览 | 当代中国",
+    "summary": "",
+    "source": {
+      "name": "當代中國",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcHM4VjlOWjQtTS10ODE1NmZzbzhrNjhQV0g1RGFEVHdXRV85SExvZjBpczM1Ui1sZGFXcU1rSkFHd3h1Q3h6cE5fZWtBbmc?oc=5",
+    "companies": [
+      "SHEIN"
     ],
     "themes": [
       "竞品动态"
