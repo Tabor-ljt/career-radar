@@ -1,9 +1,56 @@
 /* 由 scripts/collect-signals.mjs 自动生成，请勿手改；审核后把事件写入 data/signals.js */
 (function () {
   var C = window.RadarCandidates = window.RadarCandidates || { items: [] };
-  C.checkedAt = "2026-12-24T09:23:04.815Z";
+  C.checkedAt = "2026-12-25T06:47:14.110Z";
   C.windowDays = 14;
   C.items = [
+  {
+    "id": "cand-0baa939aa5",
+    "date": "2026-12-25",
+    "firstSeen": "2026-12-25",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "俄罗斯征境外网店增值税 独立站须前置配置本地化服务",
+    "summary": "",
+    "source": {
+      "name": "全球定制网",
+      "feed": "gnews-crossborder",
+      "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
+    },
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44YU1KQ0w3R1ZyQmMtUDVTMEpycGQxQlRmeG9GV2wxRWwxZFZYOTFiMGxXWENHQnhDcHdyOWFoQTFEN1VaUk5LYXgxT3N2YUU?oc=5",
+    "companies": [],
+    "themes": [
+      "独立站模式"
+    ],
+    "occupations": [
+      "dtc-site-operator"
+    ]
+  },
+  {
+    "id": "cand-4bda6c4665",
+    "date": "2026-12-24",
+    "firstSeen": "2026-12-25",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "华凯易佰刘露辞任董事，2025年薪酬46.3万元_公司新闻_财经",
+    "summary": "",
+    "source": {
+      "name": "证券之星",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMTkZFWXdIUUJOZ0pub0w3WWNTWEJQTmlKOWhkV0d5YlFEdGowb2g3ZUNXWnNmc25uWHNXMDQyaTBxUndhNTJMWWgyQU9ILXRCZUZ2QldCUFlwX2FUalozdQ?oc=5",
+    "companies": [
+      "华凯易佰"
+    ],
+    "themes": [
+      "招聘门槛"
+    ],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
+    ]
+  },
   {
     "id": "cand-2a5b1896c2",
     "date": "2026-12-24",
