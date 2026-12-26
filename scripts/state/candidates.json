@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:47:14.110Z",
+  "updatedAt": "2026-12-26T06:29:05.592Z",
   "seen": {
     "cand-d83f178778": "2026-12-24",
     "cand-874b0dc7f1": "2026-12-24",
@@ -30,9 +30,81 @@
     "cand-26f4fb5977": "2026-12-24",
     "cand-24a281bc0d": "2026-12-24",
     "cand-0baa939aa5": "2026-12-25",
-    "cand-4bda6c4665": "2026-12-25"
+    "cand-4bda6c4665": "2026-12-25",
+    "cand-0284d98d68": "2026-12-26",
+    "cand-fc7bf73613": "2026-12-26",
+    "cand-72b9fd9087": "2026-12-26"
   },
   "items": [
+    {
+      "id": "cand-0284d98d68",
+      "date": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "进出口银行首笔跨境通业务落地，精准滴灌跨境电商小微企业",
+      "summary": "",
+      "source": {
+        "name": "新浪网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2Q3hBSmtTQTNDTENVVWVQX3l2cVBHbTdzTVI5RTNaTjVCTThEWi1YYW0tMXJSVWtSb3p6TFJzTlRNX0FMdVpXcWhEUl9GTG4tU1hRSEd0cW1BZGtuOE9ZSDk0bGZWdndxQ1pldXczV3dnQQ?oc=5",
+      "companies": [
+        "跨境通"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-fc7bf73613",
+      "date": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新董秘彭文婷当董事了 去年才获得董秘培训证明",
+      "summary": "",
+      "source": {
+        "name": "新浪财经",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mZ3lTMlFKYTRtN18zcHktN0pSZXh6a1FQRW11d3drdkxGWG5ienhSMW1wLTJ1NkNJdDJTVzliWGtfR0tydlJ4S0NCajNOYjVwdDVfS1RlZ3l5cFRHWmVfVFk2VWs1MHZMRGFtVFVvTF9FZmR6SHdrVTA5bnJ1MzQ?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-72b9fd9087",
+      "date": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "从“被动响应”到“主动决策”：AI Agent的进化路径与产业重构",
+      "summary": "",
+      "source": {
+        "name": "Baidu AI Cloud",
+        "feed": "gnews-ai",
+        "query": "电商 AI Agent OR 智能体 运营 OR 营销 自动化 OR 裁员"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aQ1pqSEtWVV92UFZjcmItY0ZHT2xmWXZfRkJNQVBOY3k5eHpxYVNnNWZyeTJvSHZ4UWNNR3FlcnFBOHhsaE5teksxQ251dXJWMHlFZFNkc0NibjA?oc=5",
+      "companies": [],
+      "themes": [
+        "AI 技能"
+      ],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
     {
       "id": "cand-0baa939aa5",
       "date": "2026-12-25",
