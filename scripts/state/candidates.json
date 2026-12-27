@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:29:05.592Z",
+  "updatedAt": "2026-12-27T06:19:27.640Z",
   "seen": {
     "cand-d83f178778": "2026-12-24",
     "cand-874b0dc7f1": "2026-12-24",
@@ -33,7 +33,10 @@
     "cand-4bda6c4665": "2026-12-25",
     "cand-0284d98d68": "2026-12-26",
     "cand-fc7bf73613": "2026-12-26",
-    "cand-72b9fd9087": "2026-12-26"
+    "cand-72b9fd9087": "2026-12-26",
+    "cand-6a467e8a21": "2026-12-27",
+    "cand-9c33797586": "2026-12-27",
+    "cand-06cdf3d4ea": "2026-12-27"
   },
   "items": [
     {
@@ -128,6 +131,29 @@
       ]
     },
     {
+      "id": "cand-6a467e8a21",
+      "date": "2026-12-24",
+      "firstSeen": "2026-12-27",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "SHEIN自营品牌再招商男装品牌LORNAVO开放ODM、OEM两种合作模式- 跨境电商",
+      "summary": "",
+      "source": {
+        "name": "亿邦动力网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wamJ1bWtwcEVLWFFJX3NsSHhjMTRRYW9ZY1liWVFuYzVGU1M5SVlOUXg2b0pLcDZsU0tUVDIzTkVWcGFxMUZrbUlfaTBWX1NUTjJyaTBB?oc=5",
+      "companies": [
+        "SHEIN"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
       "id": "cand-4bda6c4665",
       "date": "2026-12-24",
       "firstSeen": "2026-12-25",
@@ -217,6 +243,31 @@
       },
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnJGQXowX2hLYzBrVDVUTmhqZkVKVXFObE44ZE52QnI3bUFfQ0otb3plbEY1eUNFaEs1QmtXalFqTnE4czRTUWVCQmZBRzItYVZoMmJOU1VYUWR2QnRScG4tdHJ5ZkVWWlpQZkkyWU1mSkVubWRyLWFDSGlidDRTNm1KMHZvTzJtZVZ3WWRhZVZvZWMzTmw1UUtldlBaTDJmSTJ5cHRn?oc=5",
       "companies": [],
+      "themes": [
+        "AI 技能"
+      ],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-9c33797586",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-27",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "[Brokerage Focus] Changjiang Securities initiates coverage of Shein-W with a Buy rating, citing advantages in building an agile supply chain",
+      "summary": "",
+      "source": {
+        "name": "Moomoo",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzVDNWVzNnlrS0E0dVJsZjVrQnJKVjZVTUQxOENmdF9kbGFobUlaT3FuMm00eU1Ccjgtdl9Sc0EzNk9qLVJwbmp2c3NRN0xodXQ3ZFJyQ01KcEdmXzl5RURxMkp4cVNaWC1JbEdMbDZETGY4YjM3SnpJQzZrYjJXdXR0X0dhZ08yVmIwU2NGc0N6Z0hXLWlDaG9aT2lMWVd0eDd5VzFEVktSRzBwdnpLY2RoUVVDX28?oc=5",
+      "companies": [
+        "SHEIN"
+      ],
       "themes": [
         "AI 技能"
       ],
@@ -601,6 +652,28 @@
       "occupations": [
         "dtc-site-operator",
         "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-06cdf3d4ea",
+      "date": "2026-12-18",
+      "firstSeen": "2026-12-27",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "广州跨境大卖一年狂揽超20亿元，靠″DTC独立站+柔性供应链″卖爆欧美！",
+      "summary": "",
+      "source": {
+        "name": "微博",
+        "feed": "gnews-dtc",
+        "query": "独立站 DTC 品牌 OR Shopify OR 转化率 OR 复购"
+      },
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWhrSnVRallGRkhlQkhzYWlEM01ZYzdtOFlOMnlqUDUtVWtrZy1BQXVLal9lTTY4eWEtRWRCU3VyR1pHR0t0Y1dYSUxIbVlPdWp6ckZWLU9CYl9zdE5fRDZQbW8zVHFadE4yQ3pQU1BqNk1ndk5lZUhkbXRkU0hpcldPQ1g?oc=5",
+      "companies": [],
+      "themes": [
+        "独立站模式"
+      ],
+      "occupations": [
+        "dtc-site-operator"
       ]
     },
     {
