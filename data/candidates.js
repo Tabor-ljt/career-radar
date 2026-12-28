@@ -1,9 +1,34 @@
 /* 由 scripts/collect-signals.mjs 自动生成，请勿手改；审核后把事件写入 data/signals.js */
 (function () {
   var C = window.RadarCandidates = window.RadarCandidates || { items: [] };
-  C.checkedAt = "2026-12-27T06:19:27.640Z";
+  C.checkedAt = "2026-12-28T07:14:13.148Z";
   C.windowDays = 14;
   C.items = [
+  {
+    "id": "cand-1f5f67b291",
+    "date": "2026-12-28",
+    "firstSeen": "2026-12-28",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "希音SHEIN盈利能力分析：最新盈利表现、核心盈利机制与长期增长空间",
+    "summary": "",
+    "source": {
+      "name": "同花顺财经",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wUC1fWDNMZmg5MU9rNUN2blIxcUYwekw5UWpRc05TdFVEQmtqcURvbTlndExJTmJYNVFoSlBPZkt5Y2I1RzE5ZlN5OW1fbEtuY1drSVFPU2xLTnNTUU5DbHZB?oc=5",
+    "companies": [
+      "SHEIN"
+    ],
+    "themes": [
+      "财报与经营"
+    ],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
+    ]
+  },
   {
     "id": "cand-0284d98d68",
     "date": "2026-12-26",
@@ -93,6 +118,31 @@
     ],
     "occupations": [
       "dtc-site-operator"
+    ]
+  },
+  {
+    "id": "cand-8b417c6cea",
+    "date": "2026-12-24",
+    "firstSeen": "2026-12-28",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "希音SHEIN目前的估值合理吗？从盈利能力、供应链效率与全球增长空间看长期价值",
+    "summary": "",
+    "source": {
+      "name": "飞象网",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNbnpJUGZSVC1vZEx0Z3ltRnZWb1dRenREUFpaT2s4MUtIb0U2QWpzTVJXemlZQkN5eDc0ZFhZcko3R1ZhV2xmemRqNjI?oc=5",
+    "companies": [
+      "SHEIN"
+    ],
+    "themes": [
+      "财报与经营"
+    ],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
     ]
   },
   {
@@ -214,6 +264,30 @@
     "occupations": [
       "dtc-site-operator",
       "amazon-platform-operator"
+    ]
+  },
+  {
+    "id": "cand-f9058a14b8",
+    "date": "2026-12-23",
+    "firstSeen": "2026-12-28",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "Velasca Shoes: DTC Business Strategy (2026)",
+    "summary": "",
+    "source": {
+      "name": "Shopify",
+      "feed": "gnews-global",
+      "query": "DTC brand layoffs OR hiring OR Shopify brand"
+    },
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xNHdOTUFxNkt0c2hodWwzWEVBeXV1VmlqWlU1SjdiUDByZkJvNC1KWV9SMWF2Z25feGRBVlFOQUhDWmEyb0RjaTl2bmpHV0Jrb1E?oc=5",
+    "companies": [
+      "Shopify"
+    ],
+    "themes": [
+      "独立站模式"
+    ],
+    "occupations": [
+      "dtc-site-operator"
     ]
   },
   {
