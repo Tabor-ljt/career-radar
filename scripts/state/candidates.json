@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:34:22.153Z",
+  "updatedAt": "2026-12-30T07:00:23.838Z",
   "seen": {
     "cand-d83f178778": "2026-12-24",
     "cand-874b0dc7f1": "2026-12-24",
@@ -47,9 +47,178 @@
     "cand-28a962cb8c": "2026-12-29",
     "cand-9527be05fe": "2026-12-29",
     "cand-be1e358f96": "2026-12-29",
-    "cand-b800058b51": "2026-12-29"
+    "cand-b800058b51": "2026-12-29",
+    "cand-9638f37d9b": "2026-12-30",
+    "cand-ac6397d1ca": "2026-12-30",
+    "cand-bc1996771e": "2026-12-30",
+    "cand-c08fa8595d": "2026-12-30",
+    "cand-67107cbaca": "2026-12-30",
+    "cand-e82235ad64": "2026-12-30",
+    "cand-67c8a8795e": "2026-12-30",
+    "cand-f67e0725b6": "2026-12-30"
   },
   "items": [
+    {
+      "id": "cand-9638f37d9b",
+      "date": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "Brazil: Shein accused of poor working conditions in warehouses",
+      "summary": "",
+      "source": {
+        "name": "Business and Human Rights Centre",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQy1BVm55dkkzeFBnajViSms4eVNUSDRUWXRmRXVraGJvOGJEM3AwNWE1RVJiUE9GSlRBWHk5QTQ4WE1hMzRmZVZueVJVc293VmJpTVNDekZ0YjFNS2wxQTBxcm5QMXN6Y203OWx2bnJaX0hkdm1IVnU3V0MtM3FFTjY4N3V4TDcteDdNd1VxTjJLbG1YZjUwVFc4N2V6dGpLb1c5bVdBVHRUVXBSSXdvS1dPanVMdUtLLWZ0OXotcHJJUUZWRDRDY25MYW5RM294cEw4X3dvMjc0aXNW?oc=5",
+      "companies": [
+        "SHEIN"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-ac6397d1ca",
+      "date": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "能源矿产产业日报(12.29) : 安克创新增长",
+      "summary": "",
+      "source": {
+        "name": "搜狐网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbkJLOS1xeTFTYlNmOTFFSGs2cXBVcmlkRDIxazdJXzlVYWNvZVFqVFdYMmRDY1EtRTdFMktRR3BIM3RLSUhnbzhyQjJtclpMVUpZNHdsYVhPZmlyZnR0b2NQUkhZcTlXSS1xLVI5cjlmOXY1QUt4UXhUOXhvNjBYbVVaY2VEVm5Y?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-bc1996771e",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "卖充电宝这么赚钱？安克创新6000名员工 千人年薪将破百万",
+      "summary": "",
+      "source": {
+        "name": "驱动之家",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1weGFYMjJuQXlUUlZRWFRPZXpsODd4WU5iWnYzLXhuTk5GaGxBVmN1ZFZScFc2NHNtbjZaZ2FIYTZtTFQyaWtid01fcks1R0NCZ2lqUlc2elM?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-c08fa8595d",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "致欧科技完成董事会换届",
+      "summary": "",
+      "source": {
+        "name": "搜狐网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZlItSS01LWtVUWh4dk5ySm9iZnhlSjdsREF6dWVfMEdidEY3ZkZhYlhzTzhOcTBrZml6dmJNT3AtZWdKS0JrM1N5a2JiVnAwN3NwU0xsLUUwSm9PU0hSbVlwZW81M3Z2eXk0YV9tdEZvMUtIMUxranVhcEg4SUZZM2x0dzJybUhOWVdPYQ?oc=5",
+      "companies": [
+        "致欧科技"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-67107cbaca",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "倒计时1天！千家跨境企业即将聚首，华凯易佰、遨森电商都来了",
+      "summary": "",
+      "source": {
+        "name": "雨果跨境",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95eS1JSHp0aFdHLW05QnBjcjRyNkVEQXlYUmhkc21UUEF4dzVPRUVkT254NmpUQ0pDNzdZUGVqdzJyRUxnSjJVTnBCOHc?oc=5",
+      "companies": [
+        "华凯易佰"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-e82235ad64",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "华凯易佰：拟补选唐林为第四届董事会非独立董事候选人",
+      "summary": "",
+      "source": {
+        "name": "东方财富",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UMnczT1pneTNJMWhBdi1FaUh5eEZkMGIweGVQUmlZdmFyXzZHeHR3RGU1eVdVdXFycGVKTTBrTm9yNTNZN0NLSFdRUHFDSDdXcDBMY2c3dDFoeThqejR6SUhkajZUZw?oc=5",
+      "companies": [
+        "华凯易佰"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-67c8a8795e",
+      "date": "2026-12-29",
+      "firstSeen": "2026-12-30",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "华凯易佰(300592):第四届董事会第二十三次会议决议",
+      "summary": "",
+      "source": {
+        "name": "中财网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Eb1RvRlBqTzE3VDljNkl3b3ZXQ0J1WnBNa29zdmxKTmZYTU9Pa1JCZ1FNUFRZX3hfU3dDNmV0a0ZZY0MweVhGRGFyYVBNYXAtR29MZVBn?oc=5",
+      "companies": [
+        "华凯易佰"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
     {
       "id": "cand-020011e6cd",
       "date": "2026-12-29",
@@ -823,172 +992,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFcyMExmdnhNVWFIazZ6MmxNdnB6NU80QklhaXVGYk9JODlBQk1oT1RTd2lJSFZ3MGtYb0VWS0Z2OXhjY1lMaGNsUlh6dE9iWm1HU081a0UxZEV3VUkxY21iRGd4bjVZeDBoUG1rTGx1U1JBUDAwckpUUnU4VElOV3lHcDFUOVRXZjFrWDRLMjFVZG9TT09ZeA?oc=5",
       "companies": [
         "华凯易佰"
-      ],
-      "themes": [],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-4c154cf972",
-      "date": "2026-12-20",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "从卖拖鞋到写代码：AI Agent如何重构自动化决策链路",
-      "summary": "",
-      "source": {
-        "name": "CSDN",
-        "feed": "gnews-ai",
-        "query": "电商 AI Agent OR 智能体 运营 OR 营销 自动化 OR 裁员"
-      },
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oVVF6Mm90bHdRcWVBaWl2bHMtN1JDbDhKbmh2RUgwekdIaENPQVh3R0xGQ21GYXYzall1YVFENTRaZ1RJWEVpSV82TTd5dHkzVmdUTGVycVhEX2hKaU0w?oc=5",
-      "companies": [],
-      "themes": [
-        "AI 技能"
-      ],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-78449c1eab",
-      "date": "2026-12-19",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "high",
-      "title": "跨境通收到山西证监局行政监管措施决定书",
-      "summary": "",
-      "source": {
-        "name": "同花顺财经",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZZzlIa1kxSHhRQVVoNE5mTU9CcU43akhsZkg3cWxEVEpRSHpIX3dhT3hrYlM0dUF4bFRORm9XbWlBdHd1Nkk2blBRMV9GazhSTFRXRVV4MEtlNWJFZ3c?oc=5",
-      "companies": [
-        "跨境通"
-      ],
-      "themes": [
-        "竞品动态"
-      ],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-ee6c733d6c",
-      "date": "2026-12-19",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "致欧科技向不特定对象发行可转债申请获深交所受理",
-      "summary": "",
-      "source": {
-        "name": "东方财富",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0NVBYdEdGMkw3SUd0NmRGNmYyN0U1OW00ZWYtbElIT1J2Nk1nY3lzUVN3NUNERldCWXBNbkVBSm5yVU1pbkdCbFJva1Yzai1VQnpBbFd3ODZ2ekRpTzJ3Rw?oc=5",
-      "companies": [
-        "致欧科技"
-      ],
-      "themes": [],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-4fcdca05a2",
-      "date": "2026-12-19",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "华凯易佰：子公司与PayPal诉讼获受理 涉诉金额合计超1.2亿美元",
-      "summary": "",
-      "source": {
-        "name": "东方财富",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85c1doS01FXzM4aXEwMkY0cGoxM1ZsWkc0d0dRSGdNdXluN1hjVkZDM0tMYkdJelM3eHJPaFpTWUZUbjM4OHNIT2QyQVZjQzkwOVlnWmlpbVNiaXNteUpLcA?oc=5",
-      "companies": [
-        "华凯易佰"
-      ],
-      "themes": [
-        "竞品动态"
-      ],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-06cdf3d4ea",
-      "date": "2026-12-18",
-      "firstSeen": "2026-12-27",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "广州跨境大卖一年狂揽超20亿元，靠″DTC独立站+柔性供应链″卖爆欧美！",
-      "summary": "",
-      "source": {
-        "name": "微博",
-        "feed": "gnews-dtc",
-        "query": "独立站 DTC 品牌 OR Shopify OR 转化率 OR 复购"
-      },
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWhrSnVRallGRkhlQkhzYWlEM01ZYzdtOFlOMnlqUDUtVWtrZy1BQXVLal9lTTY4eWEtRWRCU3VyR1pHR0t0Y1dYSUxIbVlPdWp6ckZWLU9CYl9zdE5fRDZQbW8zVHFadE4yQ3pQU1BqNk1ndk5lZUhkbXRkU0hpcldPQ1g?oc=5",
-      "companies": [],
-      "themes": [
-        "独立站模式"
-      ],
-      "occupations": [
-        "dtc-site-operator"
-      ]
-    },
-    {
-      "id": "cand-24a281bc0d",
-      "date": "2026-12-18",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "攻陷海外年轻人 SHEIN“按需生产”改写时尚规则｜企业出海 | 经济发展 | 焦点纵览 | 当代中国",
-      "summary": "",
-      "source": {
-        "name": "當代中國",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtcHM4VjlOWjQtTS10ODE1NmZzbzhrNjhQV0g1RGFEVHdXRV85SExvZjBpczM1Ui1sZGFXcU1rSkFHd3h1Q3h6cE5fZWtBbmc?oc=5",
-      "companies": [
-        "SHEIN"
-      ],
-      "themes": [
-        "竞品动态"
-      ],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-b0da96d856",
-      "date": "2026-12-18",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "安克创新发力中国市场：首家品牌体验店落地深圳前海",
-      "summary": "",
-      "source": {
-        "name": "凤凰网深圳",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBzVzM4MXdsNE5RVDQxX2h3V2NZSDhEV1pUaWlIWFdIRnYzS3pITDZqc25MSzVweDFBaEJlNFNKRzlqLUdmM2NqbU9n?oc=5",
-      "companies": [
-        "安克创新"
       ],
       "themes": [],
       "occupations": [
