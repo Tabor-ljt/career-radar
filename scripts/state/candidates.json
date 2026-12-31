@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:00:23.838Z",
+  "updatedAt": "2026-12-31T07:05:11.193Z",
   "seen": {
     "cand-d83f178778": "2026-12-24",
     "cand-874b0dc7f1": "2026-12-24",
@@ -55,9 +55,206 @@
     "cand-67107cbaca": "2026-12-30",
     "cand-e82235ad64": "2026-12-30",
     "cand-67c8a8795e": "2026-12-30",
-    "cand-f67e0725b6": "2026-12-30"
+    "cand-f67e0725b6": "2026-12-30",
+    "cand-1b0eac9012": "2026-12-31",
+    "cand-b07bd834c7": "2026-12-31",
+    "cand-523616a7a7": "2026-12-31",
+    "cand-8e45630e45": "2026-12-31",
+    "cand-3a97c48d63": "2026-12-31",
+    "cand-6f84441928": "2026-12-31",
+    "cand-98e64cc941": "2026-12-31",
+    "cand-242e9d14d7": "2026-12-31",
+    "cand-79593b415c": "2026-12-31",
+    "cand-4bfa7d60b6": "2026-12-31"
   },
   "items": [
+    {
+      "id": "cand-1b0eac9012",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "Google专家解析独立站SEO排名受阻两大因素",
+      "summary": "",
+      "source": {
+        "name": "全球定制网",
+        "feed": "gnews-crossborder",
+        "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iRHlpNWZTZXVaWDBZTS10Wm1mVU15bjUwYTZtcDZCeHNsR2o1VGFoNEZlRXBQZDdBZEtIakdRMTJpRWV0RG5KMDVZREJGR3M?oc=5",
+      "companies": [],
+      "themes": [
+        "独立站模式"
+      ],
+      "occupations": [
+        "dtc-site-operator"
+      ]
+    },
+    {
+      "id": "cand-b07bd834c7",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新近千人年薪百万？公司回应：属实 非管理层专属福利",
+      "summary": "",
+      "source": {
+        "name": "东方财富",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KdGpYQ1VwVVpVM2kwNmRvT0prMTJBbmNFQTg3VnJ1SDg0TGF5TV9EVjRRQkh0bmpHSXpKRzBGVG9SMG1CN0YwakRjWGwza3hJYVFEUXZpVGcteHE0dXBGNldBN0JKZw?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-523616a7a7",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新977人年入超百万：Q3营收增速放缓，仍有约16%员工跨过百万门槛",
+      "summary": "",
+      "source": {
+        "name": "中华网财经",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fUnluSGpNVkpfQ2FocnlWanJReGhsSTA0R1ZWUXVWWTF1U2RmMzgzOVFDb2tqRTFpNGFDMWtpSmlsOGhxX2l6T1o0aVBQUjhpS3JzdEdXZjdVdUJfaC1rV1JveWpzS2NWNTVlR3BR?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [
+        "财报与经营"
+      ],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-8e45630e45",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新百万年薪员工逼近千人！今年已达977人 比去年多202人",
+      "summary": "",
+      "source": {
+        "name": "驱动之家",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wd1NnWnhxVm1aeTdQYmlzdkpOX005ZUR2bkh4VzRHVGVaLUplVDNLN20zRUJianAzUHNCOS1ocEZFM19ieGh6OFZKZkNqRHJhUUhKVGRmYnI?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-3a97c48d63",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新大批员工实现财富自由",
+      "summary": "",
+      "source": {
+        "name": "电商派",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IWVg5cURTX3ZuYy1LYjFKdGdHeWVWY2tvckVnMG1fdkFFWGpiRUJxRkJTbUwzZ3lNempyRFpjQks2TWtudFg0Wng3eGZuQVI3N1JmblBPMGIzaUlRWEExaA?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-6f84441928",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新977名员工年薪超百万 同比增长约26%",
+      "summary": "",
+      "source": {
+        "name": "中华网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjOGtzUE9ma2M4aHhWX3p3MFkzcXhPaWVacTMtQVNmWER5M2pZZFdRX3Q2UmFIZ1NyQkhCb1JGOUR6bDdNTE5GNE9ubll2blFwYlczX0ZhUGtiMUlJSkl3ZEVYTjV3Q0d1dGpqUUxYbk4?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-98e64cc941",
+      "date": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "安克创新今年977人年薪百万 约6人中就有1人年入百万",
+      "summary": "",
+      "source": {
+        "name": "搜狐网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEhCRGF6dmFuRnpMVDVSU1gzdDdvYWtxVUh0bWYwbXlkYjFDc0o1ckV2SWF6UmNqOUhOYzRQWTBQbm5MLV94SDVzN1c1U1liWlp5S1BEU2dxOEF4MUVJX3hUeGd1UWkweHZ3ZjlJNHowSFRsRFVsMERyajJrNnh0NmZsVHBWUEdCWVNRYg?oc=5",
+      "companies": [
+        "安克创新"
+      ],
+      "themes": [],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
+    {
+      "id": "cand-242e9d14d7",
+      "date": "2026-12-30",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "致欧科技董事长宋川薪酬68.62万元 副总陈兴薪酬是他6倍多",
+      "summary": "",
+      "source": {
+        "name": "搜狐网",
+        "feed": "gnews-companies",
+        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+      },
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakR4RTJHeXExMWpvcEpQU0JsLV9LdVBlLTFtUlItbUt0S3YzNkhVTm9pMWNWbk9pendxaVQ3SG5xRU1nVmg4TmlOd2hhRmdxcmwzNDJmUjVVUmdWbk5lRVN4TkU0aUxRcU9UMkpyLVprM1U0UktQc3ZwTnRsVGVjQWVoNlloYUdYaUJJbQ?oc=5",
+      "companies": [
+        "致欧科技"
+      ],
+      "themes": [
+        "招聘门槛"
+      ],
+      "occupations": [
+        "dtc-site-operator",
+        "amazon-platform-operator"
+      ]
+    },
     {
       "id": "cand-9638f37d9b",
       "date": "2026-12-30",
@@ -669,6 +866,31 @@
       ]
     },
     {
+      "id": "cand-79593b415c",
+      "date": "2026-12-23",
+      "firstSeen": "2026-12-31",
+      "type": "媒体转引",
+      "priority": "normal",
+      "title": "Cozey: How an 8-Figure DTC Brand Entered Retail (2026)",
+      "summary": "",
+      "source": {
+        "name": "Shopify",
+        "feed": "gnews-global",
+        "query": "DTC brand layoffs OR hiring OR Shopify brand"
+      },
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTjYzUUx6b0IwQXlaUTFrLXoyb2dwdkxvVVFLUW81WS1lVmp3eWhocFozT1kwd3VXVXN5di05UDJ6Q2dKT05HemhiOHBlZ0JaM1Rxa3JlZlRBSXUzN2c?oc=5",
+      "companies": [
+        "Shopify"
+      ],
+      "themes": [
+        "独立站模式",
+        "AI 技能"
+      ],
+      "occupations": [
+        "dtc-site-operator"
+      ]
+    },
+    {
       "id": "cand-f9058a14b8",
       "date": "2026-12-23",
       "firstSeen": "2026-12-28",
@@ -785,218 +1007,6 @@
       ],
       "occupations": [
         "dtc-site-operator"
-      ]
-    },
-    {
-      "id": "cand-28285d17ba",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "跨境日报：亚马逊首开外部AI购物入口推荐与交易分离成关键- 栏目",
-      "summary": "",
-      "source": {
-        "name": "亿邦动力网",
-        "feed": "gnews-crossborder",
-        "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
-      },
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xMTVHSGlaQmFDeUNvZjRGWi1ZOE9iR3U1U2EyQWhTc1M2MFYtVS1pa1NKQnRVTEY3a3o4S1NsV1IxaUNZaTdNa3hQdktBME5xWWRralhB?oc=5",
-      "companies": [],
-      "themes": [
-        "AI 技能"
-      ],
-      "occupations": [
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-b103743cf1",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "中日跨境卖家加速布局日本独立站与社媒矩阵",
-      "summary": "",
-      "source": {
-        "name": "全球定制网",
-        "feed": "gnews-crossborder",
-        "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
-      },
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LOTltTGtyVTAtMmFfZWZZVXBycS1PZGFrRnFLclN1RDhoM1F6d0NIZERYTEdFNktCM0VZMnpmTDRQVjlSMHJzRXFHOHlBc2c?oc=5",
-      "companies": [],
-      "themes": [
-        "独立站模式"
-      ],
-      "occupations": [
-        "dtc-site-operator"
-      ]
-    },
-    {
-      "id": "cand-59fbfe89e6",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "跨境通因全资子公司管控不到位被责令改正，董事长兼总经理李勇收警示函",
-      "summary": "",
-      "source": {
-        "name": "东方财富",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2V2xVX0MydXVuY1RUU1N3UElKM0dQaTJtQXJGM3ZUZk9JNmNpd1ZCUjdrWEZTVVVxcE9KcHlsWFlObkstbW9Od2J4SU5VM3NpeGh3d1cwenpzTDdtWXBEcw?oc=5",
-      "companies": [
-        "跨境通"
-      ],
-      "themes": [],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-515eb8761b",
-      "date": "2026-12-23",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "雨果大会重磅①：Q3净利暴涨877%！华凯易佰AI降本增效跑出加速度",
-      "summary": "",
-      "source": {
-        "name": "雨果跨境",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nRTNQeUpoNFNMZDlZejkxb0VFQ1BuZFNYeDU3SWJYRXdkaFRjUTd3ay1jUXI0NkNtY3VPVlFRdHFwQ2JLbW9FclJzVFA?oc=5",
-      "companies": [
-        "华凯易佰"
-      ],
-      "themes": [
-        "财报与经营",
-        "岗位收缩",
-        "AI 技能"
-      ],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-d0c4174b54",
-      "date": "2026-12-22",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "黑五分化：TikTok Shop狂欢，Temu和SHEIN换挡",
-      "summary": "",
-      "source": {
-        "name": "21财经",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHQyRjJiVFM5bHZURWdaNHVYcTlDa0RSSWpaTnJGcnc2Sjl2QXZOUjNQZ1U3S3RNZmhiOWlickMtMHdSeGNRdE9WVDRHbkhIVUNYZkxsdWVfRnEzazUwSkZNeXdETnpPMHRvWlRIUXNLMUsyU1VTTWp3MmMyX0J1MGtTd3puc05TM0xfMQ?oc=5",
-      "companies": [
-        "SHEIN",
-        "Temu",
-        "TikTok Shop"
-      ],
-      "themes": [],
-      "occupations": [
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-ea9de4796a",
-      "date": "2026-12-22",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "希音SHEIN在2025年完成4822次供应商现场评估",
-      "summary": "",
-      "source": {
-        "name": "凤凰网财经",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJb2s1eEVWLUNXdXMzS1V1QzlFbFFSN2RPVVN1akVObVdUNWNrelZUbktHMjVQblpPNDhXdUlzRF8ya3RNVGM4MWpvSlFMWG9z?oc=5",
-      "companies": [
-        "SHEIN"
-      ],
-      "themes": [],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-ca79a69164",
-      "date": "2026-12-22",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "“充电宝一哥”的标签，何以沦为安克创新的估值封印？",
-      "summary": "",
-      "source": {
-        "name": "凤凰网",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXam5zT09QNXE1OGpoVWEyWjJNenJyQ0dIT2dHTzhTb1pHN1hfTlh5ZFVRSWZweUtQY1F2Slh1bkxlRjZBejl0Vl9acUdZZV9s?oc=5",
-      "companies": [
-        "安克创新"
-      ],
-      "themes": [],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-857bd48acb",
-      "date": "2026-12-21",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "high",
-      "title": "3C跨境大卖被曝裁员，涉及多个部门！",
-      "summary": "2026年行将收尾，跨境圈又一次被裁员的传闻牵动了神经。 回顾这一年，在国际形势动荡、关税壁垒抬升以及AI快速迭代等多重因素影响下，有卖家被汇率波动、成本抬升等“黑天鹅”拖入了前所未有的销售低谷，亦有卖家通过探索新技术、新渠道，在旺季实现了业绩翻倍增长…… 而从近期业内消息来看，部分跨境企业似乎已在…",
-      "source": {
-        "name": "搜狐",
-        "feed": "bing-crossborder",
-        "query": "跨境电商 裁员 招聘"
-      },
-      "url": "https://www.sohu.com/a/1117843645_120425492",
-      "companies": [],
-      "themes": [
-        "财报与经营",
-        "岗位收缩",
-        "AI 技能"
-      ],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
-      ]
-    },
-    {
-      "id": "cand-6f75213fbc",
-      "date": "2026-12-20",
-      "firstSeen": "2026-12-24",
-      "type": "媒体转引",
-      "priority": "normal",
-      "title": "华凯易佰：2026年三季度报告",
-      "summary": "",
-      "source": {
-        "name": "Moomoo",
-        "feed": "gnews-companies",
-        "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
-      },
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTFcyMExmdnhNVWFIazZ6MmxNdnB6NU80QklhaXVGYk9JODlBQk1oT1RTd2lJSFZ3MGtYb0VWS0Z2OXhjY1lMaGNsUlh6dE9iWm1HU081a0UxZEV3VUkxY21iRGd4bjVZeDBoUG1rTGx1U1JBUDAwckpUUnU4VElOV3lHcDFUOVRXZjFrWDRLMjFVZG9TT09ZeA?oc=5",
-      "companies": [
-        "华凯易佰"
-      ],
-      "themes": [],
-      "occupations": [
-        "dtc-site-operator",
-        "amazon-platform-operator"
       ]
     }
   ]
