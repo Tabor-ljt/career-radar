@@ -1,9 +1,55 @@
 /* 由 scripts/collect-signals.mjs 自动生成，请勿手改；审核后把事件写入 data/signals.js */
 (function () {
   var C = window.RadarCandidates = window.RadarCandidates || { items: [] };
-  C.checkedAt = "2026-12-31T07:05:11.193Z";
+  C.checkedAt = "2027-01-01T07:29:08.668Z";
   C.windowDays = 14;
   C.items = [
+  {
+    "id": "cand-be913da7e6",
+    "date": "2026-12-31",
+    "firstSeen": "2027-01-01",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "赛维时代: 关于募集资金专户完成销户的公告内容摘要",
+    "summary": "",
+    "source": {
+      "name": "证券之星",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5scU8zMDN6eDg0amNvbVNiLURCamFBcmNBVS1BbWFEbXNrSUxyMjlYS0VRMkhCaUROQ2JpWUJibEJBN0VsYjFZMGVEaFJSUEs4d0VpcFVTSF9HYjF2ZkU3Rw?oc=5",
+    "companies": [
+      "赛维时代"
+    ],
+    "themes": [],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
+    ]
+  },
+  {
+    "id": "cand-9424ee93ff",
+    "date": "2026-12-31",
+    "firstSeen": "2027-01-01",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "安克创新“分钱”出圈：拿9亿奖励员工，近千人年薪过百万",
+    "summary": "",
+    "source": {
+      "name": "搜狐网",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam1BbGM2RlRnQU1PU2dqNzhMdVFlTkxkREs1bWNacWtnTjdZZUZrWmFfM0FWaHNHZzhTQi1KektIelg5UXVXd0ZueHlGbi13OW5QN0VOdlQtaG1TcDd5U25qV3QxbGwzNVFvVkNlM25nX3hwbW1DaGpZVTZKelRrZVA3eWJJT3ZOcTU5WA?oc=5",
+    "companies": [
+      "安克创新"
+    ],
+    "themes": [],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
+    ]
+  },
   {
     "id": "cand-1b0eac9012",
     "date": "2026-12-31",
@@ -518,6 +564,32 @@
     ]
   },
   {
+    "id": "cand-37a8f01794",
+    "date": "2026-12-27",
+    "firstSeen": "2027-01-01",
+    "type": "媒体转引",
+    "priority": "normal",
+    "title": "华凯易佰：2026年第三季度归属于上市公司股东的净利润同比增长877.10%",
+    "summary": "",
+    "source": {
+      "name": "东方财富",
+      "feed": "gnews-companies",
+      "query": "\"CUPSHE\" OR \"SHEIN\" OR \"赛维时代\" OR \"子不语\" OR \"致欧科技\" OR \"安克创新\" OR \"跨境通\" OR \"华凯易佰\""
+    },
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GTmxHTS1PclpGZ1hsM2hsd1RaZHhldk1aTS04OVZ0cUhSQmppdXFlNDMxSEFtZmdab1d1dnJob3dHdDIxekRBREd3c3B3NUgxa0s0ZXMycGFkVjZpc0dXdjJfSUpKQQ?oc=5",
+    "companies": [
+      "华凯易佰"
+    ],
+    "themes": [
+      "财报与经营",
+      "竞品动态"
+    ],
+    "occupations": [
+      "dtc-site-operator",
+      "amazon-platform-operator"
+    ]
+  },
+  {
     "id": "cand-be1e358f96",
     "date": "2026-12-26",
     "firstSeen": "2026-12-29",
@@ -873,76 +945,6 @@
     "occupations": [
       "dtc-site-operator",
       "amazon-platform-operator"
-    ]
-  },
-  {
-    "id": "cand-93f636623f",
-    "date": "2026-12-23",
-    "firstSeen": "2026-12-24",
-    "type": "媒体转引",
-    "priority": "high",
-    "title": "年营收70亿，“运动耳机一哥”被传裁员",
-    "summary": "",
-    "source": {
-      "name": "观察者网",
-      "feed": "gnews-crossborder",
-      "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
-    },
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tYnhLRmJDbVZ3WF8wZEljRHNCVVhBRkQzV25TNHE0Ykxic3AzUGROd04wUVdzRzBITmRYVEhVdlJRc21yWW51WWpXQ3VIYVVrMUZrTW9HOXAzUGV6ZmxIWU5TWEY?oc=5",
-    "companies": [],
-    "themes": [
-      "财报与经营",
-      "岗位收缩"
-    ],
-    "occupations": [
-      "dtc-site-operator",
-      "amazon-platform-operator"
-    ]
-  },
-  {
-    "id": "cand-a37759d029",
-    "date": "2026-12-23",
-    "firstSeen": "2026-12-24",
-    "type": "媒体转引",
-    "priority": "normal",
-    "title": "AI订单暴涨6.6倍，流量换道，跨境商家如何卡住新入口？",
-    "summary": "",
-    "source": {
-      "name": "36Kr",
-      "feed": "gnews-crossborder",
-      "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
-    },
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zX0lCSFNfT25mMWRtVEhfUGE5STBuWldlNGctMk8zVWhQYWZaVFU4OXdVUXo3T0xwUnlla0hCZFl0blMwM3FMbzZMNWFUUQ?oc=5",
-    "companies": [],
-    "themes": [
-      "AI 技能"
-    ],
-    "occupations": [
-      "dtc-site-operator",
-      "amazon-platform-operator"
-    ]
-  },
-  {
-    "id": "cand-696b1158cb",
-    "date": "2026-12-23",
-    "firstSeen": "2026-12-24",
-    "type": "媒体转引",
-    "priority": "normal",
-    "title": "马蹄对话：AI时代，独立站如何从流量生意走向用户经营？",
-    "summary": "",
-    "source": {
-      "name": "亿邦动力网",
-      "feed": "gnews-crossborder",
-      "query": "跨境电商 财报 OR 裁员 OR 招聘 OR 独立站"
-    },
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IV25MclVfbUdOeFpQYlVSU2E2RWhtZ2ZQQUlvcFJyWmF6LVVWS216RUlrNTNGQzVWS1F6UUVpVUtSVC01Ui1JYnVFaVVmMTUtVjVjMWtB?oc=5",
-    "companies": [],
-    "themes": [
-      "独立站模式",
-      "AI 技能"
-    ],
-    "occupations": [
-      "dtc-site-operator"
     ]
   }
 ];
