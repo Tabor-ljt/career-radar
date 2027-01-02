@@ -1,7 +1,7 @@
 /* 由 scripts/collect-signals.mjs 自动生成，请勿手改；审核后把事件写入 data/signals.js */
 (function () {
   var C = window.RadarCandidates = window.RadarCandidates || { items: [] };
-  C.checkedAt = "2027-01-01T07:29:08.668Z";
+  C.checkedAt = "2027-01-02T06:56:34.486Z";
   C.windowDays = 14;
   C.items = [
   {
